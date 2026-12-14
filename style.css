@@ -1,0 +1,66 @@
+.parent{
+ width: 700px;
+ height: 200px;
+ background-color: bisque;
+ position: relative;
+}
+
+
+.child{
+ width: 200px;
+ height: 100px;
+ background-color: blue;
+ position: absolute;
+ left: 0;
+ animation: cholachol 2s ease-in-out infinite alternate;
+}
+
+
+.child2{
+ width: 200px;
+ height: 100px;
+ background-color: red;
+ position: absolute;
+ bottom: 0;
+animation: hatahati 5s ease-in infinite alternate;
+}
+
+
+@keyframes hatahati {
+  0% {
+    transform: translateX(0) scale(1);
+    background: linear-gradient(135deg, #2563eb, #06b6d4);
+    box-shadow: 0 0 10px #2563eb;
+  }
+
+  25% {
+    background: linear-gradient(135deg, #7c3aed, #ec4899);
+    transform: translateX(25%) scale(1.03);
+    box-shadow: 0 0 25px #ec4899;
+  }
+
+  50% {
+    background: linear-gradient(135deg, #ef4444, #f97316);
+    transform: translateX(50%) scale(1.05);
+    box-shadow: 0 0 30px #f97316;
+  }
+
+  75% {
+    background: linear-gradient(135deg, #16a34a, #84cc16);
+    transform: translateX(75%) scale(1.03);
+    box-shadow: 0 0 25px #16a34a;
+  }
+
+  100% {
+    background: linear-gradient(135deg, #2563eb, #06b6d4);
+    transform: translateX(100%) scale(1);
+    box-shadow: 0 0 10px #2563eb;
+  }
+}
+
+
+@keyframes cholachol {
+ to {
+  left: calc(100% - 200px);
+ }
+}
